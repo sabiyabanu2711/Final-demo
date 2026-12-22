@@ -1,0 +1,46 @@
+[
+  {
+    "id": "task-101",
+    "title": "Design REST API endpoints for task management",
+    "description": "Implement GET, POST, PATCH, and DELETE endpoints with clean input validation and HTTP status codes.",
+    "status": "done",
+    "priority": "high",
+    "category": "Backend",
+    "dueDate": "2026-12-20",
+    "createdAt": "2026-12-18T09:00:00.000Z",
+    "updatedAt": "2026-12-19T14:30:00.000Z"
+  },
+  {
+    "id": "task-102",
+    "title": "Build responsive React dashboard and task filters",
+    "description": "Add live KPI summary cards, priority badges, instant search, and status filter tabs.",
+    "status": "in-progress",
+    "priority": "high",
+    "category": "Frontend",
+    "dueDate": "2026-12-23",
+    "createdAt": "2026-12-19T10:15:00.000Z",
+    "updatedAt": "2026-12-21T16:45:00.000Z"
+  },
+  {
+    "id": "task-103",
+    "title": "Write automated API integration tests",
+    "description": "Verify CRUD routes, validation errors, and 404 responses using Node built-in test runner.",
+    "status": "in-progress",
+    "priority": "medium",
+    "category": "Testing",
+    "dueDate": "2026-12-24",
+    "createdAt": "2026-12-20T11:20:00.000Z",
+    "updatedAt": "2026-12-21T12:10:00.000Z"
+  },
+  {
+    "id": "task-104",
+    "title": "Prepare README and 5-minute demo walkthrough",
+    "description": "Document local setup steps, API endpoints, and rehearse the mentor walkthrough.",
+    "status": "todo",
+    "priority": "medium",
+    "category": "General",
+    "dueDate": "2026-12-25",
+    "createdAt": "2026-12-21T08:40:00.000Z",
+    "updatedAt": "2026-12-21T08:40:00.000Z"
+  }
+]
